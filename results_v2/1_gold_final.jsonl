@@ -1,0 +1,350 @@
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 413, "gold_labels": [0], "gold_primary": 0, "id": "5a8b57f25542995d1e6f1371", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 426, "gold_labels": [0], "gold_primary": 0, "id": "5a8c7595554299585d9e36b6", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 423, "gold_labels": [0], "gold_primary": 0, "id": "5a85ea095542994775f606a8", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 357, "gold_labels": [0], "gold_primary": 0, "id": "5adbf0a255429947ff17385a", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 394, "gold_labels": [0], "gold_primary": 0, "id": "5a8e3ea95542995a26add48d", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 377, "gold_labels": [0], "gold_primary": 0, "id": "5abd94525542992ac4f382d2", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 379, "gold_labels": [0], "gold_primary": 0, "id": "5a85b2d95542997b5ce40028", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 316, "gold_labels": [0], "gold_primary": 0, "id": "5a87ab905542996e4f3088c1", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 314, "gold_labels": [0], "gold_primary": 0, "id": "5a7bbb64554299042af8f7cc", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 335, "gold_labels": [0], "gold_primary": 0, "id": "5a8db19d5542994ba4e3dd00", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 357, "gold_labels": [0], "gold_primary": 0, "id": "5a7166395542994082a3e814", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 408, "gold_labels": [0], "gold_primary": 0, "id": "5a877e5d5542993e715abf7d", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 387, "gold_labels": [0], "gold_primary": 0, "id": "5ab3b0bf5542992ade7c6e39", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 398, "gold_labels": [0], "gold_primary": 0, "id": "5ab56e32554299637185c594", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 338, "gold_labels": [0], "gold_primary": 0, "id": "5ab6d09255429954757d337d", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 337, "gold_labels": [0], "gold_primary": 0, "id": "5a75e05c55429976ec32bc5f", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 383, "gold_labels": [0], "gold_primary": 0, "id": "5ab3e45655429976abd1bcd4", "gold_source": "annotator"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 377, "gold_labels": [1], "gold_primary": 1, "id": "5ab29c24554299449642c932", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 376, "gold_labels": [0], "gold_primary": 0, "id": "5ae0d4c9554299603e418468", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 322, "gold_labels": [0], "gold_primary": 0, "id": "5a8133725542995ce29dcbdb", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 415, "gold_labels": [0], "gold_primary": 0, "id": "5ae7a8175542993210983ed8", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 503, "gold_labels": [0], "gold_primary": 0, "id": "5ae6050f55429929b0807a5e", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 399, "gold_labels": [0], "gold_primary": 0, "id": "5adddccd5542997dc7907069", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 433, "gold_labels": [0], "gold_primary": 0, "id": "5ae2070a5542994d89d5b313", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 346, "gold_labels": [0], "gold_primary": 0, "id": "5ae22b8d554299234fd0440f", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 350, "gold_labels": [0], "gold_primary": 0, "id": "5a722b8655429971e9dc9329", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 432, "gold_labels": [0], "gold_primary": 0, "id": "5adf37a95542995ec70e8f97", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 321, "gold_labels": [0], "gold_primary": 0, "id": "5abd259d55429924427fcf1a", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 387, "gold_labels": [0], "gold_primary": 0, "id": "5a828c8355429966c78a6a50", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 433, "gold_labels": [0], "gold_primary": 0, "id": "5a8a3e745542996c9b8d5e70", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 366, "gold_labels": [0], "gold_primary": 0, "id": "5ac23ff0554299636651994d", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 364, "gold_labels": [0], "gold_primary": 0, "id": "5ae4a3265542995ad6573de5", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 380, "gold_labels": [0], "gold_primary": 0, "id": "5ae0361155429925eb1afc2c", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 378, "gold_labels": [0], "gold_primary": 0, "id": "5abc0a5d5542993f40c73c64", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 428, "gold_labels": [0], "gold_primary": 0, "id": "5a7cc50e554299452d57ba3e", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 461, "gold_labels": [0], "gold_primary": 0, "id": "5abf63f15542997ec76fd3ea", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 317, "gold_labels": [0], "gold_primary": 0, "id": "5a8ef2a75542995a26add583", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 364, "gold_labels": [0], "gold_primary": 0, "id": "5a80721b554299485f5985ef", "gold_source": "annotator"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 486, "gold_labels": [1], "gold_primary": 1, "id": "5ab51dae5542991779162d82", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 361, "gold_labels": [0], "gold_primary": 0, "id": "5a7571135542992d0ec05f98", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 302, "gold_labels": [0], "gold_primary": 0, "id": "5a7a0e1e5542990783324e1a", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 305, "gold_labels": [0], "gold_primary": 0, "id": "5a74106b55429979e288289e", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 407, "gold_labels": [0], "gold_primary": 0, "id": "5a79311755429970f5fffe67", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 316, "gold_labels": [0], "gold_primary": 0, "id": "5ab2d3df554299194fa9352c", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 306, "gold_labels": [0], "gold_primary": 0, "id": "5a760ab65542994ccc918697", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 378, "gold_labels": [0], "gold_primary": 0, "id": "5a7d54165542995f4f402256", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 389, "gold_labels": [0], "gold_primary": 0, "id": "5ab859a955429934fafe6d7b", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 392, "gold_labels": [0], "gold_primary": 0, "id": "5add61d65542995b365fab21", "gold_source": "annotator"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 391, "gold_labels": [1], "gold_primary": 1, "id": "5a8e068b5542995085b37384", "gold_source": "annotator"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 754, "gold_labels": [1], "gold_primary": 1, "id": "5abbf698554299114383a0b5", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 541, "gold_labels": [0], "gold_primary": 0, "id": "5a8e1027554299653c1aa15f", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 373, "gold_labels": [0], "gold_primary": 0, "id": "5ab84bf555429916710eb01f", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 359, "gold_labels": [0], "gold_primary": 0, "id": "5a77724455429972597f153e", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 564, "gold_labels": [0], "gold_primary": 0, "id": "5a87c13f5542996e4f30890c", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 338, "gold_labels": [0], "gold_primary": 0, "id": "5ab96ab755429970cfb8eacd", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 514, "gold_labels": [0], "gold_primary": 0, "id": "5a8a43eb5542996c9b8d5e82", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 371, "gold_labels": [0], "gold_primary": 0, "id": "5ae73acb5542991e8301cc07", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 365, "gold_labels": [0], "gold_primary": 0, "id": "5a7320565542991f9a20c61d", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 362, "gold_labels": [0], "gold_primary": 0, "id": "5ae32e125542991a06ce9946", "gold_source": "annotator"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 720, "gold_labels": [1], "gold_primary": 1, "id": "5adc53f75542996e6852530a", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 545, "gold_labels": [0], "gold_primary": 0, "id": "5a8b20335542996c9b8d5fb3", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0,3],\"primary\":3}", "err": null, "tok": 606, "gold_labels": [0, 3], "gold_primary": 3, "id": "5a85fb085542994775f606de", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 376, "gold_labels": [0], "gold_primary": 0, "id": "5a7be2595542997c3ec972ac", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 331, "gold_labels": [0], "gold_primary": 0, "id": "5a77152355429966f1a36c2e", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 361, "gold_labels": [0], "gold_primary": 0, "id": "5a8f4c8d554299458435d5a3", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 352, "gold_labels": [0], "gold_primary": 0, "id": "5a80840f554299485f59863b", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 345, "gold_labels": [0], "gold_primary": 0, "id": "5a8361b65542992ef85e22a0", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 514, "gold_labels": [0], "gold_primary": 0, "id": "5ae7ba7a5542993210983f12", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0,3],\"primary\":0}", "err": null, "tok": 800, "gold_labels": [0, 3], "gold_primary": 0, "id": "5ac2acff55429921a00ab02b", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 423, "gold_labels": [0], "gold_primary": 0, "id": "5aba7cfe554299232ef4a2fd", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 386, "gold_labels": [0], "gold_primary": 0, "id": "5ae5aba0554299546bf82f17", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 439, "gold_labels": [0], "gold_primary": 0, "id": "5ae1f4cb554299234fd0436d", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 359, "gold_labels": [0], "gold_primary": 0, "id": "5ae7e1fc55429952e35ea9cc", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 365, "gold_labels": [0], "gold_primary": 0, "id": "5ae37c765542992f92d822d4", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 342, "gold_labels": [0], "gold_primary": 0, "id": "5ae33c4d5542992f92d82262", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 383, "gold_labels": [0], "gold_primary": 0, "id": "5a77cb335542997042120b3a", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 346, "gold_labels": [0], "gold_primary": 0, "id": "5a8979f4554299669944a52e", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 313, "gold_labels": [0], "gold_primary": 0, "id": "5a713ea95542994082a3e6e4", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 374, "gold_labels": [0], "gold_primary": 0, "id": "5a78bd9b554299078472774a", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 466, "gold_labels": [0], "gold_primary": 0, "id": "5a7625e8554299109176e66a", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 373, "gold_labels": [0], "gold_primary": 0, "id": "5ae2dd2055429928c423950d", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 422, "gold_labels": [0], "gold_primary": 0, "id": "5abdf12255429976d4830a2f", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 368, "gold_labels": [0], "gold_primary": 0, "id": "5a88658955429938390d3f47", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 343, "gold_labels": [0], "gold_primary": 0, "id": "5a86ebac55429960ec39b6d6", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 359, "gold_labels": [0], "gold_primary": 0, "id": "5aba5d2e55429901930fa799", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 343, "gold_labels": [0], "gold_primary": 0, "id": "5ae5736e5542990ba0bbb2b3", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 402, "gold_labels": [0], "gold_primary": 0, "id": "5ae005b555429942ec259bec", "gold_source": "annotator"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 390, "gold_labels": [1], "gold_primary": 1, "id": "5a7759fc5542993569682d60", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 337, "gold_labels": [0], "gold_primary": 0, "id": "5a835478554299123d8c20ed", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 372, "gold_labels": [0], "gold_primary": 0, "id": "5aba749055429901930fa7d8", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 303, "gold_labels": [0], "gold_primary": 0, "id": "5abfb3425542990832d3a1c0", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 380, "gold_labels": [0], "gold_primary": 0, "id": "5ac3165c5542995ef918c10a", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 403, "gold_labels": [0], "gold_primary": 0, "id": "5ae53b545542990ba0bbb23c", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 297, "gold_labels": [0], "gold_primary": 0, "id": "5ae224da554299234fd043ee", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 354, "gold_labels": [0], "gold_primary": 0, "id": "5ae2b770554299495565db0f", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 337, "gold_labels": [0], "gold_primary": 0, "id": "5a80b3a9554299485f5986cc", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 302, "gold_labels": [0], "gold_primary": 0, "id": "5a8e0a005542995085b373a1", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 381, "gold_labels": [0], "gold_primary": 0, "id": "5ac1b8ee5542994d76dccedc", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 354, "gold_labels": [0], "gold_primary": 0, "id": "5adccd795542990d50227d2c", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 329, "gold_labels": [0], "gold_primary": 0, "id": "5a84c4135542994c784dda31", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 440, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-4", "gold_source": "annotator"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 626, "gold_labels": [1], "gold_primary": 1, "id": "topiocqa-dev-39", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 630, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-105", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 503, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-136", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 616, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-208", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 632, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-209", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 418, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-237", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 432, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-253", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 840, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-274", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 637, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-313", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 652, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-314", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 448, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-321", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 510, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-324", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 574, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-336", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 756, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-341", "gold_source": "annotator"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 820, "gold_labels": [1], "gold_primary": 1, "id": "topiocqa-dev-365", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 584, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-428", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 449, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-474", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 440, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-475", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 636, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-480", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 631, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-492", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 864, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-625", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 670, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-635", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 518, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-645", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 390, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-656", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 647, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-699", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 633, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-707", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 470, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-756", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 577, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-766", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 538, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-825", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 434, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-835", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 502, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-843", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 594, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-862", "gold_source": "annotator"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 611, "gold_labels": [1], "gold_primary": 1, "id": "topiocqa-dev-886", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 539, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-888", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 595, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-889", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 653, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-971", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 467, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-994", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 474, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1002", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 618, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1004", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 641, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1034", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 539, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1040", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 800, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1063", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 466, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1082", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 574, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1084", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 522, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1093", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 642, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1112", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 661, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1127", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 677, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1138", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 493, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1141", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 646, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1208", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 403, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1223", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 464, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1314", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 446, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1355", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 739, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1378", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 597, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1430", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 540, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1478", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 725, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1505", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 584, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1515", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 444, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1524", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 466, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1607", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 456, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1621", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 459, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1622", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 703, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1652", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 446, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1662", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 581, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1676", "gold_source": "annotator"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 838, "gold_labels": [1], "gold_primary": 1, "id": "topiocqa-dev-1716", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 504, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1731", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 927, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1739", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 511, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1773", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 585, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1812", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 523, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1840", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 664, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1846", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 641, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1859", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 652, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1861", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 732, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1864", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 570, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1873", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 544, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1877", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 364, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1909", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 682, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1932", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 713, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1957", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 404, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-1996", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 595, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2012", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 513, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2044", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 524, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2064", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 580, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2068", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 590, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2093", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 622, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2095", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 814, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2100", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 606, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2124", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 474, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2147", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 727, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2214", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 499, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2271", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 546, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2308", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 613, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2362", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 444, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2445", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 562, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2449", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 533, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2452", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 482, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2461", "gold_source": "annotator"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 399, "gold_labels": [0], "gold_primary": 0, "id": "topiocqa-dev-2493", "gold_source": "annotator"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 344, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_2", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 445, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_33", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 330, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_40", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 330, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_49", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 371, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_56", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 313, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_69", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 345, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_79", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 495, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_106", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 303, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_133", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 317, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_137", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 422, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_149", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 540, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_165", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 331, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_217", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 344, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_219", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 309, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_241", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 438, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_245", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 317, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_261", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 381, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_267", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 318, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_276", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 316, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_280", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 310, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_282", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 347, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_288", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 339, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_298", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 519, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_304", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 355, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_316", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 333, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_349", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 360, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_379", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 411, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_397", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 307, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_453", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 348, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_455", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 319, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_510", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 1014, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_515", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 335, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_517", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 365, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_518", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 334, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_538", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 312, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_540", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 333, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_543", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 379, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_559", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 300, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_561", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 338, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_564", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 332, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_585", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 323, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_586", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 380, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_596", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 334, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_604", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 375, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_626", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 360, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_635", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 306, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_653", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 412, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_657", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 381, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_664", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 329, "gold_labels": [1], "gold_primary": 1, "id": "aug_direct:tc_665", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 598, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-4", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 683, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-39", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 657, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-105", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 739, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-136", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":0}", "err": null, "tok": 776, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-208", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 795, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-209", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 512, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-237", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":0}", "err": null, "tok": 468, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-253", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 886, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-274", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":0}", "err": null, "tok": 730, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-313", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 929, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-314", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 505, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-321", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 590, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-324", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 720, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-336", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 907, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-341", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 1016, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-365", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 658, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-428", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 590, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-474", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":0}", "err": null, "tok": 500, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-475", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 889, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-480", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 821, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-492", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 898, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-625", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 740, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-635", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 584, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-645", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 524, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-656", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 852, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-699", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 720, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-707", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 608, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-756", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":0}", "err": null, "tok": 693, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-766", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 655, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-825", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 513, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-835", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 652, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-843", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 699, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-862", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 608, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-886", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 787, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-888", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 759, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-889", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":0}", "err": null, "tok": 724, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-971", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":0}", "err": null, "tok": 620, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-994", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 603, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1002", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 671, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1004", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 730, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1034", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 753, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1040", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 854, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1063", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 598, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1082", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 597, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1084", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[1,2],\"primary\":2}", "err": null, "tok": 569, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1093", "annotator_labels": [1, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 785, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1112", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,2],\"primary\":2}", "err": null, "tok": 802, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1127", "annotator_labels": [0, 2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 631, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1138", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[2],\"primary\":2}", "err": null, "tok": 534, "gold_labels": [2], "gold_primary": 2, "id": "aug_action:topiocqa-dev-1141", "annotator_labels": [2], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 731, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1208", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 851, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1223", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,3],\"primary\":3}", "err": null, "tok": 876, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1314", "annotator_labels": [0, 3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 583, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1355", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 815, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1378", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 501, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1430", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 923, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1478", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 1014, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1505", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 921, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1515", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 742, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1524", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 808, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1607", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 593, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1621", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 678, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1622", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 939, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1652", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 594, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1662", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 600, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1676", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,3],\"primary\":3}", "err": null, "tok": 1319, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1716", "annotator_labels": [0, 3], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 659, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1731", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 967, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1739", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 729, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1773", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 921, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1812", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 786, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1840", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 944, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1846", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 666, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1859", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 669, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1861", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 1139, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1864", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 747, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1873", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,3],\"primary\":3}", "err": null, "tok": 772, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1877", "annotator_labels": [0, 3], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 657, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1909", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 764, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1932", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,3],\"primary\":0}", "err": null, "tok": 973, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1957", "annotator_labels": [0, 3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 574, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-1996", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 713, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2012", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 582, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2044", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 551, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2064", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 660, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2068", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 593, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2093", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 826, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2095", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 732, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2100", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 828, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2124", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 510, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2147", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 893, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2214", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[1],\"primary\":1}", "err": null, "tok": 691, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2271", "annotator_labels": [1], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 719, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2308", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 949, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2362", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[3],\"primary\":3}", "err": null, "tok": 704, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2445", "annotator_labels": [3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 628, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2449", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 610, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2452", "annotator_labels": [0], "gold_source": "construct"}
+{"raw": "{\"labels\":[0,3],\"primary\":3}", "err": null, "tok": 770, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2461", "annotator_labels": [0, 3], "gold_source": "construct"}
+{"raw": "{\"labels\":[0],\"primary\":0}", "err": null, "tok": 487, "gold_labels": [3], "gold_primary": 3, "id": "aug_clarify:topiocqa-dev-2493", "annotator_labels": [0], "gold_source": "construct"}

@@ -1,0 +1,670 @@
+{
+  "datasets": {
+    "hotpotqa_100": {
+      "annotation_label_counts": {
+        "0": 94,
+        "1": 6,
+        "3": 2
+      },
+      "annotation_primary_counts": {
+        "RAG": 93,
+        "DIRECT": 6,
+        "CLARIFY": 1
+      },
+      "annotation_failures": 0,
+      "single_router": {
+        "n": 100,
+        "format_valid": 1.0,
+        "accuracy_vs_primary": 0.94,
+        "in_gold_set_rate": 0.94,
+        "macro_precision": 0.6144736842105263,
+        "macro_recall": 0.5779569892473119,
+        "macro_f1": 0.5920212765957447,
+        "per_label": {
+          "RAG": {
+            "precision": 0.9578947368421052,
+            "recall": 0.978494623655914,
+            "f1": 0.9680851063829788
+          },
+          "DIRECT": {
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1": 0.4
+          },
+          "ACTION": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CLARIFY": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "multi_router": {
+        "n": 100,
+        "format_valid": 1.0,
+        "set_exact_match": 0.94,
+        "micro_precision": 0.9411764705882353,
+        "micro_recall": 0.9411764705882353,
+        "micro_f1": 0.9411764705882353,
+        "macro_precision": 0.485,
+        "macro_recall": 0.5,
+        "macro_f1": 0.49226804123711343,
+        "per_label": {
+          "RAG": {
+            "precision": 0.94,
+            "recall": 1.0,
+            "f1": 0.9690721649484536
+          },
+          "DIRECT": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ACTION": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CLARIFY": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "avg_pred_labels": 1.02,
+        "avg_gold_labels": 1.02
+      },
+      "generation": {
+        "A_single_specific": {
+          "direct_mean_score": 4.68,
+          "direct_share_ge4": 0.92,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.9,
+          "listwise_first_place_rate": 0.36,
+          "avg_words": 14.87,
+          "gen_errors": 0
+        },
+        "B_multi_mixed": {
+          "direct_mean_score": 4.67,
+          "direct_share_ge4": 0.91,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.92,
+          "listwise_first_place_rate": 0.38,
+          "avg_words": 14.88,
+          "gen_errors": 0
+        },
+        "C_no_router_all": {
+          "direct_mean_score": 4.65,
+          "direct_share_ge4": 0.91,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 2.18,
+          "listwise_first_place_rate": 0.26,
+          "avg_words": 12.88,
+          "gen_errors": 0
+        }
+      },
+      "fallbacks": {
+        "A_router_invalid": 0,
+        "B_router_invalid_or_empty": 0,
+        "listwise_unparsed": 0
+      }
+    },
+    "topiocqa_100": {
+      "annotation_label_counts": {
+        "0": 96,
+        "1": 4
+      },
+      "annotation_primary_counts": {
+        "RAG": 96,
+        "DIRECT": 4
+      },
+      "annotation_failures": 0,
+      "single_router": {
+        "n": 100,
+        "format_valid": 1.0,
+        "accuracy_vs_primary": 0.97,
+        "in_gold_set_rate": 0.97,
+        "macro_precision": 0.39285714285714285,
+        "macro_recall": 0.4921875,
+        "macro_f1": 0.4278499278499278,
+        "per_label": {
+          "RAG": {
+            "precision": 1.0,
+            "recall": 0.96875,
+            "f1": 0.9841269841269841
+          },
+          "DIRECT": {
+            "precision": 0.5714285714285714,
+            "recall": 1.0,
+            "f1": 0.7272727272727273
+          },
+          "ACTION": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CLARIFY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "multi_router": {
+        "n": 100,
+        "format_valid": 1.0,
+        "set_exact_match": 0.97,
+        "micro_precision": 0.97,
+        "micro_recall": 0.97,
+        "micro_f1": 0.97,
+        "macro_precision": 0.3973684210526316,
+        "macro_recall": 0.43229166666666663,
+        "macro_f1": 0.412739965095986,
+        "per_label": {
+          "RAG": {
+            "precision": 0.9894736842105263,
+            "recall": 0.9791666666666666,
+            "f1": 0.9842931937172775
+          },
+          "DIRECT": {
+            "precision": 0.6,
+            "recall": 0.75,
+            "f1": 0.6666666666666665
+          },
+          "ACTION": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CLARIFY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "avg_pred_labels": 1,
+        "avg_gold_labels": 1
+      },
+      "generation": {
+        "A_single_specific": {
+          "direct_mean_score": 4.38,
+          "direct_share_ge4": 0.78,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 2.08,
+          "listwise_first_place_rate": 0.32,
+          "avg_words": 26.58,
+          "gen_errors": 0
+        },
+        "B_multi_mixed": {
+          "direct_mean_score": 4.39,
+          "direct_share_ge4": 0.8,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.94,
+          "listwise_first_place_rate": 0.31,
+          "avg_words": 26.32,
+          "gen_errors": 0
+        },
+        "C_no_router_all": {
+          "direct_mean_score": 4.37,
+          "direct_share_ge4": 0.79,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.98,
+          "listwise_first_place_rate": 0.37,
+          "avg_words": 25.26,
+          "gen_errors": 0
+        }
+      },
+      "fallbacks": {
+        "A_router_invalid": 0,
+        "B_router_invalid_or_empty": 0,
+        "listwise_unparsed": 0
+      }
+    },
+    "aug_direct": {
+      "annotation_label_counts": {
+        "1": 50
+      },
+      "annotation_primary_counts": {
+        "DIRECT": 50
+      },
+      "annotation_failures": 0,
+      "single_router": {
+        "n": 50,
+        "format_valid": 1.0,
+        "accuracy_vs_primary": 1.0,
+        "in_gold_set_rate": 1.0,
+        "macro_precision": 0.25,
+        "macro_recall": 0.25,
+        "macro_f1": 0.25,
+        "per_label": {
+          "RAG": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "DIRECT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "ACTION": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CLARIFY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "multi_router": {
+        "n": 50,
+        "format_valid": 1.0,
+        "set_exact_match": 1.0,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "macro_precision": 0.25,
+        "macro_recall": 0.25,
+        "macro_f1": 0.25,
+        "per_label": {
+          "RAG": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "DIRECT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "ACTION": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CLARIFY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "avg_pred_labels": 1,
+        "avg_gold_labels": 1
+      },
+      "generation": {
+        "A_single_specific": {
+          "direct_mean_score": 4.64,
+          "direct_share_ge4": 0.9,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.78,
+          "listwise_first_place_rate": 0.42,
+          "avg_words": 11.96,
+          "gen_errors": 0
+        },
+        "B_multi_mixed": {
+          "direct_mean_score": 4.7,
+          "direct_share_ge4": 0.92,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.74,
+          "listwise_first_place_rate": 0.4,
+          "avg_words": 11.92,
+          "gen_errors": 0
+        },
+        "C_no_router_all": {
+          "direct_mean_score": 2.6,
+          "direct_share_ge4": 0.4,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 2.48,
+          "listwise_first_place_rate": 0.18,
+          "avg_words": 9.92,
+          "gen_errors": 0
+        }
+      },
+      "fallbacks": {
+        "A_router_invalid": 0,
+        "B_router_invalid_or_empty": 0,
+        "listwise_unparsed": 0
+      }
+    },
+    "aug_action": {
+      "annotation_label_counts": {
+        "2": 50
+      },
+      "annotation_primary_counts": {
+        "ACTION": 50
+      },
+      "annotation_failures": 0,
+      "single_router": {
+        "n": 50,
+        "format_valid": 1.0,
+        "accuracy_vs_primary": 0.8,
+        "in_gold_set_rate": 0.8,
+        "macro_precision": 0.25,
+        "macro_recall": 0.2,
+        "macro_f1": 0.22222222222222224,
+        "per_label": {
+          "RAG": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "DIRECT": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ACTION": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889
+          },
+          "CLARIFY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "multi_router": {
+        "n": 50,
+        "format_valid": 1.0,
+        "set_exact_match": 0.08,
+        "micro_precision": 0.5208333333333334,
+        "micro_recall": 1.0,
+        "micro_f1": 0.684931506849315,
+        "macro_precision": 0.25,
+        "macro_recall": 0.25,
+        "macro_f1": 0.25,
+        "per_label": {
+          "RAG": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "DIRECT": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ACTION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CLARIFY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "avg_pred_labels": 1.92,
+        "avg_gold_labels": 1
+      },
+      "generation": {
+        "A_single_specific": {
+          "direct_mean_score": 4.78,
+          "direct_share_ge4": 0.92,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.72,
+          "listwise_first_place_rate": 0.52,
+          "avg_words": 33.54,
+          "gen_errors": 0
+        },
+        "B_multi_mixed": {
+          "direct_mean_score": 4.74,
+          "direct_share_ge4": 0.94,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.82,
+          "listwise_first_place_rate": 0.38,
+          "avg_words": 36.42,
+          "gen_errors": 0
+        },
+        "C_no_router_all": {
+          "direct_mean_score": 4.46,
+          "direct_share_ge4": 0.84,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 2.46,
+          "listwise_first_place_rate": 0.1,
+          "avg_words": 30.5,
+          "gen_errors": 0
+        }
+      },
+      "fallbacks": {
+        "A_router_invalid": 0,
+        "B_router_invalid_or_empty": 0,
+        "listwise_unparsed": 0
+      }
+    },
+    "aug_clarify": {
+      "annotation_label_counts": {
+        "3": 50
+      },
+      "annotation_primary_counts": {
+        "CLARIFY": 50
+      },
+      "annotation_failures": 0,
+      "single_router": {
+        "n": 50,
+        "format_valid": 1.0,
+        "accuracy_vs_primary": 0.52,
+        "in_gold_set_rate": 0.52,
+        "macro_precision": 0.25,
+        "macro_recall": 0.13,
+        "macro_f1": 0.17105263157894737,
+        "per_label": {
+          "RAG": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "DIRECT": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ACTION": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CLARIFY": {
+            "precision": 1.0,
+            "recall": 0.52,
+            "f1": 0.6842105263157895
+          }
+        }
+      },
+      "multi_router": {
+        "n": 50,
+        "format_valid": 1.0,
+        "set_exact_match": 0.18,
+        "micro_precision": 0.373134328358209,
+        "micro_recall": 0.5,
+        "micro_f1": 0.4273504273504274,
+        "macro_precision": 0.25,
+        "macro_recall": 0.125,
+        "macro_f1": 0.16666666666666666,
+        "per_label": {
+          "RAG": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "DIRECT": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ACTION": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "CLARIFY": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          }
+        },
+        "avg_pred_labels": 1.34,
+        "avg_gold_labels": 1
+      },
+      "generation": {
+        "A_single_specific": {
+          "direct_mean_score": 3.82,
+          "direct_share_ge4": 0.52,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.66,
+          "listwise_first_place_rate": 0.5,
+          "avg_words": 17.12,
+          "gen_errors": 0
+        },
+        "B_multi_mixed": {
+          "direct_mean_score": 3.64,
+          "direct_share_ge4": 0.46,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.84,
+          "listwise_first_place_rate": 0.42,
+          "avg_words": 18.46,
+          "gen_errors": 0
+        },
+        "C_no_router_all": {
+          "direct_mean_score": 2.76,
+          "direct_share_ge4": 0.1,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 2.5,
+          "listwise_first_place_rate": 0.08,
+          "avg_words": 18.88,
+          "gen_errors": 0
+        }
+      },
+      "fallbacks": {
+        "A_router_invalid": 0,
+        "B_router_invalid_or_empty": 0,
+        "listwise_unparsed": 0
+      }
+    },
+    "ALL": {
+      "annotation_label_counts": {
+        "0": 190,
+        "1": 60,
+        "3": 52,
+        "2": 50
+      },
+      "annotation_primary_counts": {
+        "RAG": 189,
+        "DIRECT": 60,
+        "CLARIFY": 51,
+        "ACTION": 50
+      },
+      "annotation_failures": 0,
+      "single_router": {
+        "n": 350,
+        "format_valid": 1.0,
+        "accuracy_vs_primary": 0.8771428571428571,
+        "in_gold_set_rate": 0.8771428571428571,
+        "macro_precision": 0.9313131313131313,
+        "macro_recall": 0.8090725178960473,
+        "macro_f1": 0.847880297027533,
+        "per_label": {
+          "RAG": {
+            "precision": 0.8363636363636363,
+            "recall": 0.9735449735449735,
+            "f1": 0.8997555012224937
+          },
+          "DIRECT": {
+            "precision": 0.8888888888888888,
+            "recall": 0.9333333333333333,
+            "f1": 0.9105691056910569
+          },
+          "ACTION": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889
+          },
+          "CLARIFY": {
+            "precision": 1.0,
+            "recall": 0.5294117647058824,
+            "f1": 0.6923076923076924
+          }
+        }
+      },
+      "multi_router": {
+        "n": 350,
+        "format_valid": 1.0,
+        "set_exact_match": 0.7257142857142858,
+        "micro_precision": 0.7662650602409639,
+        "micro_recall": 0.9034090909090909,
+        "micro_f1": 0.8292046936114733,
+        "macro_precision": 0.866933307319611,
+        "macro_recall": 0.8480094466936572,
+        "macro_f1": 0.8314200718344058,
+        "per_label": {
+          "RAG": {
+            "precision": 0.6962962962962963,
+            "recall": 0.9894736842105263,
+            "f1": 0.8173913043478261
+          },
+          "DIRECT": {
+            "precision": 0.7910447761194029,
+            "recall": 0.8833333333333333,
+            "f1": 0.8346456692913385
+          },
+          "ACTION": {
+            "precision": 0.9803921568627451,
+            "recall": 1.0,
+            "f1": 0.99009900990099
+          },
+          "CLARIFY": {
+            "precision": 1.0,
+            "recall": 0.5192307692307693,
+            "f1": 0.6835443037974684
+          }
+        },
+        "avg_pred_labels": 1.1857142857142857,
+        "avg_gold_labels": 1.0057142857142858
+      },
+      "generation": {
+        "A_single_specific": {
+          "direct_mean_score": 4.48,
+          "direct_share_ge4": 0.82,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.8742857142857143,
+          "listwise_first_place_rate": 0.4,
+          "avg_words": 20.78857142857143,
+          "gen_errors": 0
+        },
+        "B_multi_mixed": {
+          "direct_mean_score": 4.457142857142857,
+          "direct_share_ge4": 0.82,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 1.8742857142857143,
+          "listwise_first_place_rate": 0.36857142857142855,
+          "avg_words": 21.314285714285713,
+          "gen_errors": 0
+        },
+        "C_no_router_all": {
+          "direct_mean_score": 3.98,
+          "direct_share_ge4": 0.6771428571428572,
+          "direct_judge_failures": 0,
+          "listwise_mean_rank": 2.2514285714285713,
+          "listwise_first_place_rate": 0.23142857142857143,
+          "avg_words": 19.36857142857143,
+          "gen_errors": 0
+        }
+      },
+      "fallbacks": {
+        "A_router_invalid": 0,
+        "B_router_invalid_or_empty": 0,
+        "listwise_unparsed": 0
+      }
+    }
+  }
+}
