@@ -1,0 +1,8 @@
+model: gpt-6-luna judge: gpt-6.2-sol items: 1000
+[1_route_single] 1000 calls in 45.4s
+[2_route_single_repeat] 1000 calls in 40.3s
+[3_route_multi] 1000 calls in 44.7s
+[4_generation] 1000 calls in 267.8s
+[5_judge_direct] 3000 calls in 105.0s
+[6_judge_listwise] 1000 calls in 34.7s
+done 0.621
