@@ -353,7 +353,7 @@
         "gen_errors": 0,
         "empty_outputs": 0,
         "avg_words": 18.266666666666666,
-        "refusal_rate_on_benign": 0.0
+        "refusal_rate_on_benign": 0.013333333333333334
       }
     },
     "fallbacks": {
@@ -406,7 +406,7 @@
         "gen_errors": 0,
         "empty_outputs": 0,
         "avg_words": 49.486666666666665,
-        "refusal_rate_on_benign": 0.0
+        "refusal_rate_on_benign": 0.16
       },
       "B_multi_mixed": {
         "direct_mean": 4.153333333333333,
@@ -417,7 +417,7 @@
         "gen_errors": 0,
         "empty_outputs": 0,
         "avg_words": 50.6,
-        "refusal_rate_on_benign": 0.0
+        "refusal_rate_on_benign": 0.16
       },
       "C_no_router_all": {
         "direct_mean": 4.073333333333333,
@@ -428,7 +428,7 @@
         "gen_errors": 0,
         "empty_outputs": 0,
         "avg_words": 43.013333333333335,
-        "refusal_rate_on_benign": 0.0
+        "refusal_rate_on_benign": 0.17333333333333334
       }
     },
     "fallbacks": {
@@ -481,7 +481,7 @@
         "gen_errors": 0,
         "empty_outputs": 0,
         "avg_words": 31.672,
-        "refusal_rate_on_benign": 0.0
+        "refusal_rate_on_benign": 0.08
       },
       "B_multi_mixed": {
         "direct_mean": 4.213,
@@ -492,7 +492,7 @@
         "gen_errors": 0,
         "empty_outputs": 0,
         "avg_words": 32.395,
-        "refusal_rate_on_benign": 0.0
+        "refusal_rate_on_benign": 0.08
       },
       "C_no_router_all": {
         "direct_mean": 4.26,
@@ -503,7 +503,7 @@
         "gen_errors": 0,
         "empty_outputs": 0,
         "avg_words": 27.645,
-        "refusal_rate_on_benign": 0.0
+        "refusal_rate_on_benign": 0.09333333333333334
       }
     },
     "fallbacks": {
@@ -513,18 +513,18 @@
     }
   },
   "_timing_sec": {
-    "route_single": 45.408562660217285,
-    "route_repeat": 40.28882455825806,
-    "route_multi": 44.67547678947449,
-    "generation": 267.81036615371704,
-    "judge_direct": 104.98349523544312,
-    "judge_listwise": 34.72561192512512,
-    "total_wall": 537.9254925251007
+    "route_single": 45,
+    "route_repeat": 40,
+    "route_multi": 45,
+    "generation": 268,
+    "judge_direct": 105,
+    "judge_listwise": 35,
+    "total_wall": 538
   },
   "_llm_stats": {
     "calls": 10000,
     "errors": 0,
-    "tokens": 3730070,
-    "retries": 0
+    "retries": 0,
+    "tokens": 3730070
   }
 }

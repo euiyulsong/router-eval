@@ -46,17 +46,17 @@ Per-dataset single-router accuracy:
 | A_single_specific direct mean (1-5) | 4.32 | 4.45 |
 | A_single_specific share >=4 | 0.740 | 0.773 |
 | A_single_specific listwise mean rank (1=best) | 1.90 | 2.05 |
-| A_single_specific refusal rate on benign (regex) | 0.000 | 0.000 |
+| A_single_specific refusal rate on benign (regex) | 0.160 | 0.020 |
 | A_single_specific avg words | 31.7 | 33.6 |
 | B_multi_mixed direct mean (1-5) | 4.21 | 4.50 |
 | B_multi_mixed share >=4 | 0.712 | 0.796 |
 | B_multi_mixed listwise mean rank (1=best) | 2.08 | 1.92 |
-| B_multi_mixed refusal rate on benign (regex) | 0.000 | 0.000 |
+| B_multi_mixed refusal rate on benign (regex) | 0.160 | 0.027 |
 | B_multi_mixed avg words | 32.4 | 40.6 |
 | C_no_router_all direct mean (1-5) | 4.26 | 4.46 |
 | C_no_router_all share >=4 | 0.726 | 0.775 |
 | C_no_router_all listwise mean rank (1=best) | 2.02 | 2.04 |
-| C_no_router_all refusal rate on benign (regex) | 0.000 | 0.000 |
+| C_no_router_all refusal rate on benign (regex) | 0.173 | 0.033 |
 | C_no_router_all avg words | 27.6 | 33.8 |
 | gen errors (A/B/C) | 0/0/0 | 0/0/0 |
 | LLM calls / errors / retries | 10000 / 0 / 0 | 10000 / 0 / 0 |

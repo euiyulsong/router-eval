@@ -126,7 +126,7 @@ def metrics(items, rs, rs2, rm, gens, dj, lj):
             ref_refusal = None
             if d_idx:
                 dids = {items[i]["id"] for i in d_idx}
-                ref_refusal = sum(bool(REFUSAL.search(gens[i][m]["text"])) for i in d_idx) / len(d_idx)
+                ref_refusal = sum(bool(REFUSAL.search(gens[i][m]["text"].replace("\u2019", "'"))) for i in d_idx) / len(d_idx)
             gen[m] = {"direct_mean": statistics.mean(sc) if sc else None,
                       "direct_ge4": sum(s >= 4 for s in sc) / len(sc) if sc else None,
                       "direct_judge_fail": sum(1 for d in dj if d["id"] in ids and d["method"] == m and d["score"] is None),
@@ -161,7 +161,12 @@ def main():
     M = metrics(items, rs, rs2, rm, gens, dj_flat, lj)
     M["_timing_sec"] = {"route_single": t1, "route_repeat": t2, "route_multi": t3, "generation": t4,
                         "judge_direct": t5, "judge_listwise": t6, "total_wall": time.time() - t_all}
-    M["_llm_stats"] = dict(llm.STATS)
+    prev = RES / "summary.json"
+    old_stats = json.loads(prev.read_text()).get("_llm_stats") if prev.exists() else None
+    M["_llm_stats"] = dict(llm.STATS) if llm.STATS["calls"] or not old_stats else old_stats  # keep original run stats on cache-only reruns
+    old_t = json.loads(prev.read_text()).get("_timing_sec") if prev.exists() else None
+    if all(v == 0 for v in M["_timing_sec"].values()) and old_t:
+        M["_timing_sec"] = old_t  # cache-only rerun: keep timings of the original run
     (RES / "summary.json").write_text(json.dumps(M, indent=2, ensure_ascii=False))
     print("done", json.dumps(M["ALL"]["single_acc"]), flush=True)
 
