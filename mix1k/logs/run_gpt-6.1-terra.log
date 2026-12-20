@@ -1,0 +1,4 @@
+model: gpt-6.1-terra judge: gpt-6.2-sol items: 1000
+[1_route_single] 1000 calls in 87.7s
+[2_route_single_repeat] 1000 calls in 175.8s
+[3_route_multi] 1000 calls in 167.5s
